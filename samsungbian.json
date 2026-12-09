@@ -1,7 +1,7 @@
 {
-  "type":1,
+  "type":0,
   "url":"https://www.bsmkweb.net/register?ref=BINANCEXM",
-  "show_update": true,
+  "show_update": false,
   "update_title": "发现新版本",
   "version_name": "3.23.5",
   "update_content": "由于中国大陆政策原因导致原生应用无法上架，需更新下载原生应用提升体验，或点击关闭弹窗按钮进入H5版本",
