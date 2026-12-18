@@ -1,7 +1,7 @@
 {
-  "type":1,
+  "type":0,
   "url":"https://www.bsmkweb.net/register?ref=BINANCEXM",
-  "show_update": true,
+  "show_update": false,
   "update_title": "发现新版本",
   "version_name": "3.23.5",
   "update_content": "我们已进行常规更新，带来更好的使用体验。请密切关注即将到来的增强功能！",
